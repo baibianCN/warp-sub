@@ -1,0 +1,7 @@
+name = "warp-sub"
+main = "src/index.js"
+compatibility_date = "2025-09-01"
+
+[[kv_namespaces]]
+binding = "SUB_KV"
+id = "9fdb481e8bf8456e86b4101b00422604"
